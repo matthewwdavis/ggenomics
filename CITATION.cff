@@ -17,6 +17,14 @@ authors:
     orcid: "https://orcid.org/0009-0004-8933-349X"
 version: "0.4.0"
 date-released: "2026-12-13"
+doi: "10.5281/zenodo.25164859"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25164859"
+    description: "All versions; always resolves to the newest"
+  - type: doi
+    value: "10.5281/zenodo.25164860"
+    description: "Version 0.4.0, archived on Zenodo"
 license: MIT
 repository-code: "https://github.com/matthewwdavis/ggenomics"
 url: "https://github.com/matthewwdavis/ggenomics"

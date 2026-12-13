@@ -6,5 +6,7 @@ bibentry(
   author = person("Matthew", "Davis", comment = c(ORCID = "0009-0004-8933-349X")),
   year = "2026",
   note = paste("R package version", meta$Version),
+  publisher = "Zenodo",
+  doi = "10.5281/zenodo.25164859",
   url = "https://github.com/matthewwdavis/ggenomics"
 )

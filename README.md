@@ -513,8 +513,8 @@ Contributions are welcome! To contribute:
 If `ggenomics` helped with your work, please cite the version you used:
 
 > Davis, M. (2026). *ggenomics: genomic feature visualizations with
-> ggplot2* (Version 0.4.0) \[Computer software\].
-> <https://github.com/matthewwdavis/ggenomics>
+> ggplot2* (Version 0.4.0) \[Computer software\]. Zenodo.
+> <https://doi.org/10.5281/zenodo.25164859>
 
 <details>
 <summary>
@@ -528,6 +528,8 @@ BibTeX
   version = {0.4.0},
   year = {2026},
   month = {12},
+  publisher = {Zenodo},
+  doi = {10.5281/zenodo.25164859},
   url = {https://github.com/matthewwdavis/ggenomics}
 }
 ```
@@ -536,8 +538,11 @@ BibTeX
 
 In R, `citation("ggenomics")` prints the reference for the version you
 have installed; GitHub’s **Cite this repository** button (top right of
-this page) gives the same. Releases will get a DOI from Zenodo, to cite
-instead of the GitHub link once there is one.
+this page) gives the same. The DOI,
+[10.5281/zenodo.25164859](https://doi.org/10.5281/zenodo.25164859),
+covers every version and always leads to the newest; version 0.4.0 on
+its own is
+[10.5281/zenodo.25164860](https://doi.org/10.5281/zenodo.25164860).
 
 ## License
 
