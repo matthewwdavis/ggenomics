@@ -20,6 +20,7 @@ knitr::opts_chunk$set(echo = TRUE)
 -   [Legacy Functions](#legacy)
 -   [Getting Help](#help)
 -   [Contribution](#contribution)
+-   [How to cite](#how-to-cite)
 -   [License](#license)
 
 ## Introduction {#introduction}
@@ -353,9 +354,33 @@ Contributions are welcome! To contribute:
 -   Make your changes in a new branch.
 -   Submit a pull request with a detailed description of your changes.
 
+## How to cite {#how-to-cite}
+
+If `ggenomics` helped with your work, please cite the version you used:
+
+> Davis, M. (2026). *ggenomics: genomic feature visualizations with ggplot2* (Version 0.4.0) [Computer software]. https://github.com/matthewwdavis/ggenomics
+
+<details>
+<summary>BibTeX</summary>
+
+```bibtex
+@software{Davis_ggenomics_2026,
+  author = {Davis, Matthew},
+  title = {ggenomics: genomic feature visualizations with ggplot2},
+  version = {0.4.0},
+  year = {2026},
+  month = {12},
+  url = {https://github.com/matthewwdavis/ggenomics}
+}
+```
+
+</details>
+
+In R, `citation("ggenomics")` prints the reference for the version you have installed; GitHub's **Cite this repository** button (top right of this page) gives the same. Releases will get a DOI from Zenodo, to cite instead of the GitHub link once there is one.
+
 ## License {#license}
 
-This package is licensed under the MIT License. See the [LICENSE](https://github.com/matthewwdavis/ggenomics/blob/main/LICENSE) file for details.
+This package is licensed under the MIT License. See the [LICENSE](https://github.com/matthewwdavis/ggenomics/blob/main/LICENSE.md) file for details.
 
 ```{r, include=FALSE, eval=FALSE}
 rmarkdown::render("README.Rmd", output_format = "github_document")

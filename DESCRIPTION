@@ -1,14 +1,14 @@
 Package: ggenomics
 Title: Create Genomic Feature Visualizations 
-Version: 0.3.0
+Version: 0.4.0
 Authors@R: 
     person("Matthew", "Davis", , "mtdavis@ucdavis.edu", role = c("aut", "cre"),
            comment = c(ORCID = "0009-0004-8933-349X"))
 Description: A package for visualizing genomic features, performing genome quality control, and
     identifying genomic phenomenon utilizing the flexibility of ggplot2.
-    Additional functionality is expected to be added to ggideo
+    Additional functionality is expected to be added to ggenomics
     to improve flexibility and visualization capabilities over time.
-License: `use_mit_license()`
+License: MIT + file LICENSE
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
 RoxygenNote: 7.3.2

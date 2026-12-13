@@ -1,2 +1,9 @@
-^ggideo\.Rproj$
+^ggenomics\.Rproj$
 ^\.Rproj\.user$
+^LICENSE\.md$
+^CITATION\.cff$
+^\.zenodo\.json$
+^README\.Rmd$
+^README_files$
+^claude-commands\.log$
+^[^/]*\.fasta\.gz$

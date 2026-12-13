@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use ggenomics in your work, please cite it as below."
+title: "ggenomics: genomic feature visualizations with ggplot2"
+abstract: >-
+  ggenomics is an R package for plotting genomic features with ggplot2. It reads genome
+  assemblies from FASTA files, counts telomere repeats in fixed-size windows, builds genome
+  tables of chromosome lengths and telomere sizes, and draws telomere plots and chromosome
+  ideograms for haploid and haplotype-phased diploid assemblies as ggplot2 objects that can be
+  customised further. It also makes sliding-window tables from positional data such as mutation
+  calls, and includes helpers that save plots as matching PDF, PNG and SVG files for the mosaic
+  figure-assembly app (save_for_mosaic) and rebuild a mosaic figure from its updated plots
+  (mosaic_build).
+type: software
+authors:
+  - family-names: Davis
+    given-names: Matthew
+    orcid: "https://orcid.org/0009-0004-8933-349X"
+version: "0.4.0"
+date-released: "2026-12-13"
+license: MIT
+repository-code: "https://github.com/matthewwdavis/ggenomics"
+url: "https://github.com/matthewwdavis/ggenomics"
+keywords:
+  - genomics
+  - ggplot2
+  - ideogram
+  - telomeres
+  - genome visualization
+  - R package
